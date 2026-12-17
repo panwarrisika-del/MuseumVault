@@ -1,0 +1,30 @@
+
+# MySQL exports and backups
+*.dump
+*.bak
+*.backup
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Build and dependency folders
+node_modules/
+dist/
+build/
